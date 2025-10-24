@@ -145,23 +145,18 @@ class CustomFooter extends HTMLElement {
             <p>
               Designer graphique et développeur passionné, je crée des solutions visuelles percutantes et des expériences digitales mémorables.
             </p>
-            <div class="social-links">
-              <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
-              <a href="#" aria-label="Facebook"><i data-feather="facebook"></i></a>
-              <a href="#" aria-label="Behance"><i data-feather="image"></i></a>
-              <a href="#" aria-label="Dribbble"><i data-feather="dribbble"></i></a>
-              <a href="#" aria-label="GitHub"><i data-feather="github"></i></a>
-            </div>
+            
+           
           </div>
           
           <div class="footer-column">
-            <h3>Liens rapides</h3>
+            <h3>Menu</h3>
             <ul class="footer-links">
               <li><a href="#hero"><i data-feather="chevron-right"></i> Accueil</a></li>
               <li><a href="#services"><i data-feather="chevron-right"></i> Services</a></li>
               <li><a href="#portfolio"><i data-feather="chevron-right"></i> Portfolio</a></li>
               <li><a href="#pricing"><i data-feather="chevron-right"></i> Tarifs</a></li>
-              <li><a href="#contact"><i data-feather="chevron-right"></i> Contact</a></li>
+              <li><a href="#contact"><i data-feather="chevron-right"></i> Contacts</a></li>
             </ul>
           </div>
           
@@ -172,30 +167,30 @@ class CustomFooter extends HTMLElement {
               <li><a href="#"><i data-feather="chevron-right"></i> Développement Web</a></li>
               <li><a href="#"><i data-feather="chevron-right"></i> UX/UI Design</a></li>
               <li><a href="#"><i data-feather="chevron-right"></i> Photographie</a></li>
-              <li><a href="#"><i data-feather="chevron-right"></i> Conseil Créatif</a></li>
+              <li><a href="#"><i data-feather="chevron-right"></i> Développement Mobile</a></li>
             </ul>
           </div>
           
           <div class="footer-column">
-            <h3>Contact</h3>
+            <h3>Contacts</h3>
             <p>
               <i data-feather="mail" class="inline mr-2"></i>
-              contact@petergraphic.com
+              petergraphic35@gmail.com
             </p>
             <p>
               <i data-feather="phone" class="inline mr-2"></i>
-              +1 (234) 567-890
+              +509 3846-7474
             </p>
             <p>
               <i data-feather="map-pin" class="inline mr-2"></i>
-              Paris, France
+              Jacmel, Haiti
             </p>
           </div>
         </div>
         
         <div class="footer-bottom">
           <p class="copyright">
-            &copy; 2024 Peter Graphic. Tous droits réservés.
+            &copy; 2025 Peter Graphic. Tous droits réservés.
           </p>
           <div class="legal-links">
             <a href="#">Politique de confidentialité</a>
